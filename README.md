@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Noelia Julieta Villalba
 
-<!--
-**noeliajv86/noeliajv86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍💻 **Desarrolladora en formación | Estudiante en Alura Latam**
 
-Here are some ideas to get you started:
+Bienvenido a mi perfil de GitHub. Actualmente estoy finalizando la Nivelación en control de versiones y lógica de programación.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Tecnologías en proceso:
+* 🐍 **Python:** Sintaxis básica y estructura de scripts.
+* 📂 **Git y GitHub:** Trabajo con repositorios, resolución de conflictos y buenas prácticas.
+* 💻 **Visual Studio Code:** Mi entorno de desarrollo principal.
+
+---
+
+### ✅ Metas académicas cumplidas:
+* Desafíos de control de versiones completados de forma manual por CMD.
+* Aprendizaje sobre el uso correcto de documentación Markdown y `.gitignore`.
